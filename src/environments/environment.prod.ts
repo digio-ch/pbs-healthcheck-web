@@ -11,5 +11,5 @@ export const environment = {
   gamification: {
     resetEnabled: false,
   },
-  version: '1.12.2'
+  version: '1.13.0'
 };
